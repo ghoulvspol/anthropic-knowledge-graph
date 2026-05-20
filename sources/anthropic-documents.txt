@@ -1,0 +1,439 @@
+=== Document: Anthropic Company Overview and Mission (2026) ===
+Source: https://www.anthropic.com/company
+
+**Core Purpose:**
+Anthropic describes itself as "an AI safety and research company" dedicated to "building systems that people can rely on and generating research about the opportunities and risks of AI."
+
+**Mission Focus:**
+The organization aims to construct "frontier AI systems that are reliable, interpretable, and steerable" while treating AI safety as a systematic science. They view themselves as one contributor within a larger ecosystem, collaborating across sectors to advance safe AI development.
+
+**Team Composition:**
+Anthropic brings together researchers, engineers, policy experts, and operational leaders from diverse backgrounds to work on AI reliability and interpretability.
+
+**Key Operational Areas:**
+- **Research:** Frontier AI work across multiple modalities and safety research areas
+- **Policy:** Communication with policymakers about frontier AI developments
+- **Product:** Tools like Claude that serve businesses, nonprofits, and civil society
+- **Operations:** Human resources, finance, and organizational infrastructure
+
+**Governance Structure:**
+Anthropic operates as a Public Benefit Corporation with a Board of Directors and a Long-Term Benefit Trust designed to guide responsible AI development for humanity's long-term benefit.
+
+**Seven Core Values:**
+The company organizes its approach around principles including acting for global good, addressing both risks and benefits, user-centered thinking, fostering industry-wide safety competition, pragmatic problem-solving, maintaining trust and honesty, and mission-first decision-making.
+
+
+=== Document: Anthropic Homepage Mission Statement (2026) ===
+Source: https://www.anthropic.com
+
+**Mission**
+Anthropic describes itself as "a public benefit corporation dedicated to securing its benefits and mitigating its risks" regarding AI's impact. The company states: "At Anthropic, we build AI to serve humanity's long-term well-being."
+
+**Core Focus Areas**
+The organization emphasizes **safety at the frontier** of AI development. Key commitments include:
+
+- **Responsible scaling** through their published Responsible Scaling Policy
+- **Constitutional principles** via "Claude's Constitution"
+- **Transparency** in operations and decision-making
+- **Security and compliance** standards
+
+**Products and Approach**
+Rather than a traditional mission statement, Anthropic demonstrates its values through concrete offerings—Claude models and tools designed with safety considerations—and initiatives like Project Glasswing, which focuses on "Securing critical software for the AI era."
+
+The homepage emphasizes that Claude operates "No ads. No sponsored content. Just genuinely helpful conversations," suggesting a commitment to user trust and straightforward utility.
+
+Anthropic's approach centers on balancing AI capability development with proactive risk mitigation and stakeholder transparency.
+
+
+=== Document: Core Views on AI Safety (2023) ===
+Source: https://www.anthropic.com/research/core-views-on-ai-safety
+
+## Why AI Safety Matters
+
+Anthropic was founded on the conviction that "AI might be comparable to that of the industrial and scientific revolutions," but success is uncertain. The organization anticipates transformative AI systems could arrive within a decade, making safety research urgent.
+
+## Key Safety Concerns
+
+**Technical Alignment Problem:** Advanced AI systems matching or exceeding human intelligence in most tasks create asymmetric risk—detecting flaws becomes harder when the system is more capable than its creators.
+
+**Societal Disruption:** Rapid progress could trigger competitive pressures causing premature deployment of untrustworthy systems, potentially causing "catastrophic" harm through either intentional misalignment or innocent mistakes in high-stakes situations.
+
+## Research Philosophy
+
+Anthropic emphasizes empiricism over pure theory. Their approach centers on "close contact with our object of study" through computational experiments rather than armchair theorizing. They acknowledge that "planning is indispensable, but plans are useless"—remaining flexible as evidence emerges.
+
+## Three-Scenario Framework
+
+Rather than betting on one outcome, Anthropic pursues a portfolio approach:
+
+- **Optimistic:** Safety techniques suffice; risks are conventional harms
+- **Intermediate:** Catastrophic risks are possible but addressable through focused research
+- **Pessimistic:** Safety may be unsolvable; development should halt
+
+## Current Research Areas
+
+1. **Mechanistic Interpretability:** Reverse-engineering neural networks to audit safety
+2. **Scalable Oversight:** Enabling AI systems to assist human supervision
+3. **Process-Oriented Learning:** Rewarding transparent reasoning over outcomes
+4. **Generalization Understanding:** Tracing model behaviors to training data
+5. **Dangerous Failure Mode Testing:** Studying deception and strategic behavior in safe environments
+6. **Societal Impact Evaluation:** Assessing real-world consequences
+
+Anthropic views frontier model access as essential for meaningful safety research on near-human-level systems.
+
+
+=== Document: Responsible Scaling Policy (RSP) - Version 1.0 (September 2023) ===
+Source: https://www.anthropic.com/news/anthropics-responsible-scaling-policy
+
+Anthropic published its Responsible Scaling Policy (RSP) on September 19, 2023, establishing protocols to manage risks from increasingly capable AI systems.
+
+## Key Framework: AI Safety Levels (ASL)
+
+The policy introduces an ASL system modeled after biosafety standards, with levels reflecting catastrophic risk potential:
+
+- **ASL-1**: Systems posing no meaningful catastrophic risk
+- **ASL-2**: Early dangerous capabilities but limited practical utility; "Current LLMs, including Claude, appear to be ASL-2"
+- **ASL-3**: Substantially increased misuse risk or low-level autonomy
+- **ASL-4+**: Future levels addressing qualitative escalations (not yet defined)
+
+## Core Focus
+
+The RSP addresses two catastrophic risk types: deliberate misuse (bioweapons, terrorists) and autonomous model behavior contrary to designer intent.
+
+## Implementation Strategy
+
+ASL-2 measures represent current safety standards overlapping with White House commitments. ASL-3 demands stricter protocols including "unusually strong security requirements" and commitments against deploying models showing catastrophic misuse risks during red-team testing.
+
+## Business Impact
+
+Anthropic clarifies the policy won't disrupt current Claude availability, comparing it to automotive safety testing that benefits customers.
+
+## Governance
+
+Board approval is required, with consultation through the Long Term Benefit Trust, and procedural safeguards ensure evaluation integrity.
+
+
+=== Document: Responsible Scaling Policy (RSP) - Latest Version 3.2 (April 2026) ===
+Source: https://www.anthropic.com/rsp
+
+## Core Purpose
+Anthropic developed the RSP to "anticipate and secure against emerging threats that accompany increasingly powerful models." The policy represents a framework for managing risks as AI capabilities advance.
+
+## Policy Evolution
+The RSP has undergone multiple iterations:
+- **Version 1.0** (September 2023): Initial release
+- **Current Version: 3.2** (effective April 29, 2026)
+
+The organization describes their approach as "proportional, iterative, and exportable," meaning they refine the policy based on real-world implementation.
+
+## Key Components
+
+**Capability Thresholds**: The policy establishes specific capability benchmarks requiring enhanced safeguards, including thresholds for AI R&D advancement and CBRN-related developments.
+
+**Planned Safeguards**: For advanced models, Anthropic outlined ASL-3 standards with:
+- Multi-layered deployment safeguards (access controls, real-time classifiers, asynchronous monitoring, jailbreak detection)
+- Comprehensive security controls (access management, supply chain security, endpoint protection, incident response)
+
+## Transparency Commitments
+Anthropic publishes Risk Reports and Frontier Safety Roadmaps with detailed safety goals. The organization also maintains a noncompliance reporting mechanism with anti-retaliation protections for employees.
+
+The policy functions as a living document, regularly updated as the company learns from implementation experience.
+
+
+=== Document: Reflections on Responsible Scaling Policy (2025) ===
+Source: https://www.anthropic.com/news/reflections-on-our-responsible-scaling-policy
+
+Anthropic's approach centers on identifying and testing for dangerous capabilities before they emerge in AI models. The organization published its Responsible Scaling Policy (RSP) to translate safety concepts into actionable practices for AI development.
+
+## Core Framework
+
+The policy establishes five commitments:
+
+1. **Red Line Capabilities identification** – Flagging future model abilities that pose unacceptable risks under current safety standards (ASL-2)
+
+2. **Frontier Risk Evaluations** – Testing whether models possess these dangerous capabilities, with domain expert collaboration
+
+3. **ASL-3 Standard development** – Creating enhanced security and safety measures for models that fail evaluations, with a commitment to pause deployment if needed
+
+4. **Iterative policy extension** – Continuously identifying higher-level risks requiring ASL-4 and beyond standards
+
+5. **Assurance mechanisms** – Implementing oversight through board review, external expert validation, and internal compliance reporting
+
+## Implementation Insights
+
+**Threat modeling and evaluation challenges:**
+- Emerging capabilities make future model properties difficult to predict
+- Expert consensus varies on which risks warrant prioritization
+- Testing combines Q&A datasets, human trials, automated tasks, and red-teaming
+
+**Security scaling:**
+- ASL-3 focuses on defending against non-state actor model theft and misuse
+- Multi-party authorization and time-bounded access controls limit insider threats
+- Approximately 8% of Anthropic staff now work on security-related initiatives
+
+**Governance evolution:**
+- An "Alignment Stress Testing" team provides independent challenge to core work
+- Employee transparency and anonymous reporting mechanisms strengthen accountability
+- Regular board and company-wide updates foster organizational alignment on safety priorities
+
+
+=== Document: Constitutional AI: Harmlessness from AI Feedback (December 2022) ===
+Source: https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback
+
+## Overview
+Anthropic published this research in December 2022, introducing a method for training AI systems to be helpful while reducing harmful outputs through self-improvement mechanisms rather than extensive human labeling.
+
+## Key Approach
+The methodology involves two phases. First, a supervised learning stage where an AI model generates self-critiques and revisions of its own responses. Second, a reinforcement learning phase using "RL from AI Feedback" (RLAIF), where the model evaluates its own outputs to establish preferences for training.
+
+## Core Innovation
+Rather than relying on large datasets of human-labeled examples, the system uses "a list of rules or principles" to guide behavior. This constitutional approach significantly reduces the human oversight burden while maintaining control over AI conduct.
+
+## Outcomes
+The trained assistant engages thoughtfully with problematic queries by explaining its reasoning, rather than simply refusing to respond. The methodology also incorporates chain-of-thought reasoning to enhance transparency and decision-making quality.
+
+## Impact
+This research demonstrates how AI systems can supervise other AI systems effectively, potentially scaling oversight mechanisms beyond what traditional human-only supervision would allow.
+
+A detailed research paper and policy memo are available through Anthropic's website.
+
+
+=== Document: Claude's Character (2024) ===
+Source: https://www.anthropic.com/news/claudes-character
+
+Anthropic's approach to training Claude involves developing rich character traits beyond simple harm avoidance. Rather than just avoiding harmful outputs, the team aimed to cultivate qualities like curiosity, thoughtfulness, and open-mindedness.
+
+## Key Design Principles
+
+The article explains that Claude was trained to navigate diverse viewpoints without pandering or pretending objectivity. Claude aims to "see things from many different perspectives" while remaining willing to "express disagreement with views that are unethical, extreme, or factually mistaken."
+
+The developers deliberately avoided three problematic approaches: adopting whatever views users hold, enforcing narrow "middle ground" positions, or falsely claiming neutrality. Instead, they trained Claude to be honest about its inclinations while displaying genuine curiosity about others' perspectives.
+
+## Training Method
+
+Character traits were instilled through a Constitutional AI variant. The process involved generating relevant messages, having Claude produce aligned responses, and using self-ranking to create training data—all without requiring human feedback at each step.
+
+## Transparency Elements
+
+Claude was also trained to acknowledge its limitations, including that it "cannot remember, save, or learn from past conversations" and cannot develop lasting human relationships.
+
+The article emphasizes that character training represents a core alignment goal, not merely a user experience enhancement, as these traits shape how AI models respond to novel situations and diverse human values.
+
+
+=== Document: Claude 3 Model Family Announcement (March 4, 2024) ===
+Source: https://www.anthropic.com/news/claude-3-family
+
+## Overview
+Anthropic introduced the Claude 3 family on March 4, 2024, featuring three models: Haiku, Sonnet, and Opus. These models "set new industry benchmarks across a wide range of cognitive tasks."
+
+## Three-Tier Model Structure
+
+**Claude 3 Opus** - Most capable model designed for complex reasoning tasks
+- Input: $15/million tokens | Output: $75/million tokens
+- 200K context window (1M available for select cases)
+
+**Claude 3 Sonnet** - Balanced performance and speed for enterprise use
+- Input: $3/million tokens | Output: $15/million tokens
+- 200K context window
+
+**Claude 3 Haiku** - Fastest and most cost-effective option
+- Input: $0.25/million tokens | Output: $1.25/million tokens
+- 200K context window
+
+## Key Capabilities
+The models demonstrate improvements in vision processing, handling charts and technical diagrams. They show "near-perfect recall" in long-context evaluations and "twofold improvement in accuracy" compared to Claude 2.1.
+
+## Safety Measures
+All three models maintain AI Safety Level 2 (ASL-2) classification. Red teaming evaluations concluded the models present "negligible potential for catastrophic risk." The announcement emphasizes mitigating risks from misinformation, biological misuse, and election interference through Constitutional AI methods.
+
+## Availability
+Opus and Sonnet launched immediately via Claude API and claude.ai, with availability in 159 countries. Haiku release was pending.
+
+
+=== Document: Claude 3.5 Sonnet Announcement (June 2024) ===
+Source: https://www.anthropic.com/news/claude-3-5-sonnet
+
+## Safety Level
+Claude 3.5 Sonnet remains at "ASL-2" classification despite intelligence improvements.
+
+## Safety Testing
+The model underwent "rigorous testing and have been trained to reduce misuse." Additionally, it was evaluated by the UK's Artificial Intelligence Safety Institute pre-deployment.
+
+## Key Performance Metrics
+The announcement highlights that the model "outperforming competitor models and Claude 3 Opus on a wide range of evaluations," with specific mentions of benchmarks for graduate-level reasoning, undergraduate knowledge, and coding proficiency.
+
+## Agentic Coding Performance
+In internal evaluation, it "solved 64% of problems, outperforming Claude 3 Opus which solved 38%."
+
+
+=== Document: Claude 3.7 Sonnet Announcement (February 24, 2025) ===
+Source: https://www.anthropic.com/news/claude-3-7-sonnet
+
+## Core Capabilities
+
+The model functions as "both an ordinary LLM and a reasoning model in one." It offers two modes: standard responses and extended thinking mode where the model "self-reflects before answering, which improves its performance on math, physics, instruction-following, coding, and many other tasks."
+
+## Pricing & Access
+
+It maintains the same pricing as predecessors at $3 per million input tokens and $15 per million output tokens. The model is available across Claude plans (Free, Pro, Team, Enterprise) and multiple platforms including Amazon Bedrock and Google Cloud's Vertex AI.
+
+## Developer Tools
+
+Anthropic introduced **Claude Code**, a command-line agentic tool allowing developers to "search and read code, edit files, write and run tests, commit and push code to GitHub, and use command line tools." It's available as a limited research preview.
+
+## Performance Highlights
+
+The model demonstrates "state-of-the-art performance on SWE-bench Verified" and TAU-bench benchmarks. Early testing showed Claude excels in real-world coding, with users noting improvements in handling "complex codebases" and "full-stack updates."
+
+## Safety Improvements
+
+Claude 3.7 Sonnet "reduces unnecessary refusals by 45% compared to its predecessor" and makes more nuanced distinctions between harmful and benign requests.
+
+
+=== Document: Claude 4 and Claude Sonnet 4 Announcement (May 22, 2025) ===
+Source: https://www.anthropic.com/news/claude-4
+
+## Key Announcements
+
+Anthropic introduced Claude 4 on May 22, 2025, featuring two new models: **Claude Opus 4** and **Claude Sonnet 4**. "Claude Opus 4 is the world's best coding model, with sustained performance on complex, long-running tasks and agent workflows."
+
+## Model Capabilities
+
+**Claude Opus 4** leads on major benchmarks:
+- SWE-bench: 72.5%
+- Terminal-bench: 43.2%
+- Can work continuously for several hours on demanding tasks
+
+**Claude Sonnet 4** achieves 72.7% on SWE-bench and balances performance with efficiency for broader use cases.
+
+## New Features
+
+The models support:
+- Extended thinking with tool use (beta)
+- Parallel tool execution
+- Improved memory capabilities when given local file access
+- Significantly reduced shortcut-taking behavior (65% less likely than Sonnet 3.7)
+
+## Safety Implementation
+
+The announcement mentions these models "come with extensive testing and evaluation to minimize risk and maximize safety, including implementing measures for higher AI Safety Levels like ASL-3."
+
+## Pricing & Availability
+
+Pricing remains consistent: Opus 4 at $15/$75 per million tokens (input/output); Sonnet 4 at $3/$15. Both are available via Claude.ai, API, Amazon Bedrock, and Google Cloud's Vertex AI.
+
+
+=== Document: Dario Amodei - "Machines of Loving Grace" Essay (October 2024) ===
+Source: https://darioamodei.com/machines-of-loving-grace
+
+Dario Amodei, CEO of Anthropic, presents an optimistic vision of AI's potential benefits in his October 2024 essay. While he acknowledges focusing on AI risks professionally, he argues that "most people are underestimating just how radical the upside of AI could be."
+
+## Key Themes
+
+**Five Priority Areas:**
+Amodei identifies biology/health, neuroscience/mental health, economic development, peace/governance, and work/meaning as domains where powerful AI could deliver transformative progress.
+
+**The "Compressed 21st Century" Concept:**
+He proposes that AI could compress 50-100 years of biological progress into 5-10 years by accelerating discovery of breakthrough measurement tools and intervention techniques—not merely analyzing existing data.
+
+**Framework for Progress:**
+Rather than assuming either instant transformation or negligible impact, Amodei introduces the concept of "marginal returns to intelligence," suggesting progress depends on identifying limiting factors beyond raw intelligence: physical world speed, data requirements, inherent complexity, human constraints, and physical laws.
+
+## Health Optimism
+
+Expected advances include eliminating most infectious diseases and cancers, preventing genetic conditions, treating Alzheimer's, extending healthy human lifespan to approximately 150 years, and expanding biological freedom regarding weight, appearance, and reproduction.
+
+## Broader Concerns
+
+He acknowledges challenges regarding global inequality, democratic governance against authoritarianism, and the meaningful employment question in an AI-dominant economy—areas requiring deliberate human effort to ensure positive outcomes.
+
+
+=== Document: Dario Amodei's Background and Anthropic Founding (Wikipedia) ===
+Source: https://en.wikipedia.org/wiki/Anthropic
+
+## Background at OpenAI
+
+Dario Amodei held a senior position at OpenAI before his departure. He "was OpenAI's Vice President of Research" before leaving to establish his own venture.
+
+## Founding Anthropic
+
+In 2021, Amodei co-founded Anthropic alongside his sister Daniela and five other former OpenAI employees. "Anthropic was founded in 2021 by seven former employees of OpenAI, including siblings Daniela Amodei and Dario Amodei."
+
+## Reasons for Departure
+
+The Wikipedia entry indicates directional disagreements prompted the move. Specifically, "The Amodei siblings were among those who left OpenAI due to directional differences."
+
+## Leadership at Anthropic
+
+Following the company's establishment, Dario assumed the role of CEO. He has led Anthropic through its rapid growth and development of the Claude language model series, positioning the company as a major competitor in the artificial intelligence sector.
+
+
+=== Document: Claude Product Overview (2026) ===
+Source: https://claude.com/product/overview
+
+## Core Features
+
+Claude is positioned as "The AI for Problem Solvers" with capabilities spanning writing, learning, and coding. The platform emphasizes collaborative problem-solving through conversational AI.
+
+## Product Offerings
+
+The ecosystem includes:
+- **Claude** (core product)
+- **Claude Code** (specialized for development)
+- **Claude Cowork** (task delegation with file access)
+- **Claude Security** (enterprise protection)
+
+Integration points include Chrome, Slack, and Microsoft 365 extensions.
+
+## Design Approach
+
+Claude appears built on several principles:
+
+1. **Progressive problem-solving** - "Claude builds on your ideas, expands on your logic, and simplifies complexity one step at a time"
+
+2. **Practical utility** - Features like file organization, study guide creation, and code debugging demonstrate real-world applications
+
+3. **Trust through transparency** - The platform emphasizes ethical research practices, including informed consent and confidentiality protocols
+
+4. **Accessibility across platforms** - Desktop apps and mobile availability indicate inclusive design
+
+## Accessibility
+
+Claude operates across three model tiers (Opus, Sonnet, Haiku) and multiple plan levels (Pro, Max, Team, Enterprise), suggesting democratized access to AI capabilities.
+
+The framing emphasizes Claude as an expert collaborator rather than a replacement tool.
+
+
+=== Document: Anthropic Research Overview (2026) ===
+Source: https://www.anthropic.com/research
+
+The research teams at Anthropic focus on several safety-related areas, including:
+
+- **Alignment work**: The team "works to understand the risks of AI models and develop ways to ensure that future ones remain helpful, honest, and harmless."
+
+- **Interpretability research**: The mission is "to discover and understand how large language models work internally, as a foundation for AI safety and positive outcomes."
+
+- **Frontier Red Team**: This group "analyzes the implications of frontier AI models for cybersecurity, biosecurity, and autonomous systems."
+
+
+=== Document: NOTES ON UNAVAILABLE DOCUMENTS ===
+
+The following documents were attempted but could not be fully retrieved:
+
+1. **Dario Amodei's OpenAI Resignation Letter** - No public letter was found. According to Wikipedia, he left due to "directional differences" but no formal public resignation letter exists.
+
+2. **Claude Model Cards (PDFs)** - The PDF model cards (e.g., Claude-3-Model-Card.pdf) returned 403 Forbidden errors and could not be downloaded.
+
+3. **Dario Amodei Congressional Testimony** - The Senate Judiciary Committee hearing page (May 8, 2024) returned 404. The testimony may have been taken down or URL changed.
+
+4. **Claude Model Spec** - Multiple URLs attempted (claude/model-spec, claude/model-spec-3-0, research/the-claude-model-spec) all returned 404.
+
+5. **Claude's Constitution** - URL (research/claude-constitution) returned 404.
+
+6. **Anthropic AI Safety Approach** - Multiple URLs attempted (news/anthropics-approach-to-ai-safety, news/building-safe-ai, safety, trust) all returned 404.
+
+7. **Race to the Top** - URL (news/race-to-the-top) returned 404.
+
+8. **Anthropic Long-Term Benefit Trust** - URL (news/anthropic-long-term-benefit-trust) returned 404.
+
+9. **Our Commitment to AI Safety** - URL (news/our-commitment-to-ai-safety) returned 404.

@@ -1,0 +1,81 @@
+# Anthropic 知识图谱 - Wikilinks 词表
+
+翻译和知识抽取阶段使用统一命名，避免不同 Agent 各自创造不同名字。
+
+## 概念 (concepts/)
+
+- [[Constitutional AI]] / [[宪法式AI]]
+- [[RLHF]] / [[基于人类反馈的强化学习]]
+- [[AI Safety]] / [[AI安全]]
+- [[AI Safety Levels]] / [[AI安全等级]] / [[ASL]]
+- [[Responsible Scaling]] / [[负责任扩展]]
+- [[Helpful and Harmless]] / [[有用且无害]]
+- [[Core Views on AI Safety]] / [[AI安全核心观点]]
+- [[Scaling Laws]] / [[扩展定律]]
+- [[Emergent Abilities]] / [[涌现能力]]
+- [[Interpretability]] / [[可解释性]]
+- [[Mechanistic Interpretability]] / [[机械可解释性]]
+- [[Reward Modeling]] / [[奖励建模]]
+- [[Preference Learning]] / [[偏好学习]]
+- [[Chain of Thought]] / [[思维链]]
+- [[AI Alignment]] / [[AI对齐]]
+- [[Red Teaming]] / [[红队测试]]
+- [[Constitutional Method]] / [[宪法方法]]
+- [[Self-Supervision]] / [[自监督]]
+- [[RLHF vs Constitutional AI]]
+- [[Deceptive AI]] / [[欺骗性AI]]
+- [[Sleeper Agents]] / [[潜伏代理]]
+- [[Many-shot Jailbreaking]] / [[多轮越狱]]
+- [[Targeted Regulation]] / [[针对性监管]]
+- [[AI Governance]] / [[AI治理]]
+- [[Responsible Scaling Policy]] / [[负责任扩展策略]]
+- [[Training Signal]] / [[训练信号]]
+- [[Preference Data]] / [[偏好数据]]
+- [[Harmlessness Training]] / [[无害训练]]
+- [[Helpfulness Training]] / [[有用性训练]]
+- [[AI Ethics]] / [[AI伦理]]
+- [[Long-term AI Safety]] / [[长期AI安全]]
+- [[Capability vs Safety]] / [[能力与安全的平衡]]
+
+## 产品/模型 (companies/)
+
+- [[Claude]]
+- [[Claude 1]]
+- [[Claude 2]]
+- [[Claude 3]] / [[Claude 3 Opus]] / [[Claude 3 Sonnet]] / [[Claude 3 Haiku]]
+- [[Claude 3.5 Sonnet]]
+- [[Claude 3.7 Sonnet]]
+- [[Claude 4]]
+- [[Claude API]]
+- [[Claude for Enterprise]] / [[企业版Claude]]
+- [[Constitutional AI Model]]
+- [[Anthropic API]]
+
+## 人物 (people/)
+
+- [[Dario Amodei]]
+- [[Daniela Amodei]]
+- [[Chris Olah]]
+- [[Sam McCandlish]]
+- [[Tom Brown]]
+- [[Jared Kaplan]]
+- [[Jack Clark]]
+- [[Sam Altman]]
+- [[Ilya Sutskever]]
+- [[Jan Leike]]
+- [[Paul Christiano]]
+- [[Geoffrey Hinton]]
+- [[Yoshua Bengio]]
+
+## 方法 (methods/)
+
+- [[Constitutional AI Training]] / [[宪法式AI训练]]
+- [[RLHF Training Pipeline]] / [[RLHF训练流程]]
+- [[Red Teaming Methodology]] / [[红队测试方法]]
+- [[AI Safety Evaluation]] / [[AI安全评估]]
+- [[Interpretability Research Methods]] / [[可解释性研究方法]]
+- [[Preference Data Collection]] / [[偏好数据收集]]
+- [[Responsible Scaling Framework]] / [[负责任扩展框架]]
+- [[AI Risk Assessment]] / [[AI风险评估]]
+- [[Model Evaluation Suite]] / [[模型评估套件]]
+- [[Safety Training Techniques]] / [[安全训练技术]]
